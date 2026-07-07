@@ -1,0 +1,20 @@
+# Microsoft Defender XDR
+## Notes
+- [[XDR Overview]]
+- [[Defender for Office 365]]
+- [[Defender for Endpoint]]
+- [[Defender for Cloud Apps]]
+- [[Defender for Identity]]
+- [[Exposure, Vulnerabilities, and Threat Intelligence]]
+- [[Portal and Security Copilot]]
+## Source Material
+- [[_Describe Microsoft Defender XDR services]]
+- [[_Describe Microsoft Defender for Office 365]]
+- [[_Describe Microsoft Defender for Endpoint]]
+- [[_Describe Microsoft Defender for Cloud Apps]]
+- [[_Describe Microsoft Defender for Identity]]
+- [[_Describe Microsoft Defender Vulnerability Management]]
+- [[_Describe Microsoft Defender Threat Intelligence]]
+- [[_Describe Microsoft Security Exposure Management]]
+- [[_Describe the Microsoft Defender portal]]
+- [[_Describe Copilot integration with Microsoft Defender XDR]]
